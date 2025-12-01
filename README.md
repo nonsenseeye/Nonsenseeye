@@ -1,5 +1,4 @@
-## Hi there 👋
-
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=312243ssrzxw5t7habijcwjpypmi&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=true&profanity=false&bar_color=5a6ca3&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 <!--
 **nonsenseeye/Nonsenseeye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
