@@ -1,7 +1,6 @@
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=312243ssrzxw5t7habijcwjpypmi&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=true&profanity=false&bar_color=5a6ca3&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 <!--![e07efb56](https://github.com/user-attachments/assets/184aabb5-1b86-460a-b0a0-0307d11aaa00)
-
-**nonsenseeye/Nonsenseeye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![e07efb56](https://github.com/user-attachments/assets/2fd0b2fe-2351-4137-b894-620b5bebcbc2)
 
 Here are some ideas to get you started:
 
