@@ -4,8 +4,7 @@
 
 ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
 
-![anytext](https://i.pinimg.com/1200x/b6/bf/6d/b6bf6d8db592f8241eb891d743fc57ad.jpg)
-
+![anytext](https://i.pinimg.com/736x/f1/d8/f8/f1d8f86396688652c1ffa9c2484ec735.jpg)
 
 ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿
 
