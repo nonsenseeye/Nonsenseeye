@@ -9,7 +9,13 @@
     for now, let me be by your side , like a charm to keep you safe ..."
                    — Eve - yumeni atera
 
+
 ![anytext](https://dividers.crd.co/assets/images/gallery10/8a8a2081.gif?v=05d33f91)
+
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=2000&color=89CFF0&center=true&vCenter=true&width=550&height=100&lines=Yes.+Yes.+You%2C+too%2C+suck+in+the+oxygen.;The+baton's+right+over+there.;Headshot+through+these+noisy+thoughts.;Shoot+out+that+beating+heart.;Tug+on+the+line+you+can't+see;and+the+man+behind+the+curtain+appears.;What+do+those+eyes+capture%3F" alt="Dramaturgy Lyrics" />
+</div>
 
 
 <div align="center">
