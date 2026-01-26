@@ -7,7 +7,7 @@
     " on nights so painful it hurts, 
     my heart remains as blue as ever, helplessly so.
     for now, let me be by your side , like a charm to keep you safe ..."
-                   — Eve
+                   — Eve - yumeni atera
 
 ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
 
