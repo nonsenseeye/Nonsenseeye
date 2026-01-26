@@ -14,6 +14,10 @@
 
 ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
 
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nonsenseeye&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Eve Stats" />
+</div>
+
 ![anytext](https://i.pinimg.com/736x/f1/d8/f8/f1d8f86396688652c1ffa9c2484ec735.jpg)
 
 ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿
