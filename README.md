@@ -9,21 +9,17 @@
     for now, let me be by your side , like a charm to keep you safe ..."
                    — Eve - yumeni atera
 
+![anytext](https://dividers.crd.co/assets/images/gallery10/8a8a2081.gif?v=05d33f91)
 
                    
 
 ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nonsenseeye&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Eve Stats" />
-</div>
 
 ![anytext](https://i.pinimg.com/736x/f1/d8/f8/f1d8f86396688652c1ffa9c2484ec735.jpg)
 
 ‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿
 
 
-![anytext](https://dividers.crd.co/assets/images/gallery10/8a8a2081.gif?v=05d33f91)
 
 
 <div align="right">
