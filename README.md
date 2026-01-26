@@ -11,7 +11,10 @@
 
 ![anytext](https://dividers.crd.co/assets/images/gallery10/8a8a2081.gif?v=05d33f91)
 
-                   
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nonsenseeye&bg_color=00000000&color=89CFF0&line=89CFF0&point=FFFFFF&area=true&hide_border=true" width="100%">
+</div>     
 
 ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
 
