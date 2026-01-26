@@ -2,6 +2,13 @@
 
 ![anytext](https://dividers.crd.co/assets/images/gallery10/e07efb56.gif?v=05d33f91)
 
+![anytext](https://gifcity.carrd.co/assets/images/gallery287/40e70895.gif?v=49efbe4c) ⊱ ────── {.⋅ ![anytext](https://gifcity.carrd.co/assets/images/gallery05/3649d236.gif?v=49efbe4c) ⋅.} ────── ⊰ ![anytext](https://gifcity.carrd.co/assets/images/gallery287/40e70895.gif?v=49efbe4c)
+  
+    " on nights so painful it hurts, 
+    my heart remains as blue as ever, helplessly so.
+    for now, let me be by your side , like a charm to keep you safe ..."
+                   — Eve
+
 ⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢⌢
 
 ![anytext](https://i.pinimg.com/736x/f1/d8/f8/f1d8f86396688652c1ffa9c2484ec735.jpg)
